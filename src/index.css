@@ -38,22 +38,22 @@
 
     --radius: 0.5rem;
 
-    /* Custom portfolio tokens */
+    /* Custom portfolio tokens - GitHub green heatmap */
     --contribution-empty: 0 0% 92%;
-    --contribution-low: 0 0% 75%;
-    --contribution-medium: 0 0% 50%;
-    --contribution-high: 0 0% 25%;
-    --contribution-max: 0 0% 0%;
+    --contribution-low: 142 40% 70%;
+    --contribution-medium: 142 45% 50%;
+    --contribution-high: 142 50% 35%;
+    --contribution-max: 142 55% 25%;
 
     --font-serif: 'Playfair Display', Georgia, serif;
     --font-sans: 'Inter', system-ui, sans-serif;
   }
 
   .dark {
-    --background: 0 0% 2%;
+    --background: 0 0% 4%;
     --foreground: 0 0% 98%;
 
-    --card: 0 0% 6%;
+    --card: 0 0% 8%;
     --card-foreground: 0 0% 98%;
 
     --popover: 0 0% 4%;
@@ -78,11 +78,11 @@
     --input: 0 0% 15%;
     --ring: 0 0% 80%;
 
-    /* Custom portfolio tokens - dark mode */
-    --contribution-empty: 0 0% 15%;
-    --contribution-low: 0 0% 30%;
-    --contribution-medium: 0 0% 50%;
-    --contribution-high: 0 0% 70%;
+    /* Custom portfolio tokens - GitHub green heatmap dark mode */
+    --contribution-empty: 0 0% 12%;
+    --contribution-low: 142 40% 25%;
+    --contribution-medium: 142 45% 35%;
+    --contribution-high: 142 50% 45%;
     --contribution-max: 0 0% 95%;
   }
 }
@@ -108,7 +108,7 @@
 
 @layer components {
   .section-heading {
-    @apply text-3xl md:text-4xl font-semibold tracking-tight mb-8;
+    @apply text-2xl md:text-3xl font-semibold tracking-tight mb-6 text-foreground;
     font-family: var(--font-serif);
   }
 

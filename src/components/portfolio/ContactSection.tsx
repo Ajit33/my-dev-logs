@@ -3,7 +3,7 @@ import { Mail, MapPin, ArrowUpRight } from "lucide-react";
 
 const ContactSection = () => {
   return (
-    <section className="py-20">
+    <section className="py-12 md:py-16">
       <div className="container-portfolio">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
