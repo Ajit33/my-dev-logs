@@ -10,28 +10,22 @@ interface Experience {
 
 const experiences: Experience[] = [
   {
-    company: "Company Name",
-    role: "Senior Full Stack Developer",
-    period: "2023 — Present",
+    company: "Performalytic Corp",
+    role: "Backend Developer",
+    period: "Mar 2025 — Present",
     description:
-      "Leading development of core product features, implementing scalable solutions, and mentoring junior developers.",
+      "Designing and owning scalable backend systems and data pipelines. Built a 3-stage ETL pipeline (raw → silver → gold) using Node.js and Express, improving reporting accuracy by 15% and increasing ingestion throughput by 35%. Working extensively with PostgreSQL, Redis, and performance-critical workflows.",
     current: true,
   },
   {
-    company: "Previous Company",
-    role: "Full Stack Developer",
-    period: "2021 — 2023",
+    company: "Gram Tarang Inclusive Development Services",
+    role: "Software Developer (Contract)",
+    period: "Apr 2024 — Nov 2024",
     description:
-      "Built and maintained multiple client-facing applications using React, Node.js, and PostgreSQL.",
-  },
-  {
-    company: "Freelance",
-    role: "Frontend Developer",
-    period: "2019 — 2021",
-    description:
-      "Worked with various national and international clients to deliver high-quality web applications.",
-  },
+      "Modernized a large-scale skill assessment platform by migrating from PHP to MERN. Delivered backend and frontend features for onboarding, batch management, payments, and certification automation, improving performance by 40% for 1000+ users and supporting daily workflows for 380+ training partners.",
+  }
 ];
+
 
 const ExperienceSection = () => {
   return (

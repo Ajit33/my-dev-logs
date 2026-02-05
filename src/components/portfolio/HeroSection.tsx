@@ -11,37 +11,51 @@ const HeroSection = () => {
         >
           {/* Avatar placeholder */}
           <div className="w-20 h-20 rounded-xl bg-muted mb-8 overflow-hidden border border-border">
-            <div className="w-full h-full bg-gradient-to-br from-muted to-muted-foreground/20" />
+            <img
+              src="/profile.jpg" // place image in public/
+              alt="Ajit Kumar Pradhan"
+              className="w-full h-full object-cover"
+            />
           </div>
 
           {/* Main heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-tight mb-6">
-            I'm a Designer Engineer.
+            I’m a Backend Engineer.
             <br />
-            <span className="text-muted-foreground">A Developer who can Design.</span>
+            <span className="text-muted-foreground">
+              I design systems that scale, stay secure, and perform under load.
+            </span>
           </h1>
 
           {/* Bio */}
           <div className="space-y-4 max-w-2xl">
             <p className="text-lg text-muted-foreground">
-              <span className="text-foreground font-medium">Your Name</span> • Based in Your Location
+              <span className="text-foreground font-medium">
+                Ajit Kumar Pradhan
+              </span>{" "}
+              • Banpur, Odisha, India
             </p>
+
             <p className="text-muted-foreground leading-relaxed">
-              Currently a Full Stack Developer at{" "}
-              <a href="#" className="text-foreground link-underline font-medium">
-                Company
-              </a>
-              . Previously freelancing for various national and international clients. 
-              I'm passionate about building polished interfaces and crafting seamless 
-              user experiences, with a philosophy that the best animations are those 
-              that feel so natural they go entirely unnoticed.
+              Backend Developer with 1+ years of experience building secure and
+              scalable systems using Node.js, PostgreSQL, Redis, and Prisma.
+              Currently working at{" "}
+              <span className="text-foreground font-medium">
+                Performalytic Corp
+              </span>
+              , where I design high-throughput data pipelines and
+              production-grade backend architectures.
+              <br />
+              <br />I care deeply about system reliability, clean abstractions,
+              and solving real-world problems—whether it’s authentication
+              hardening, database performance, or distributed data flows.
             </p>
           </div>
 
           {/* Social links */}
           <div className="flex gap-6 mt-8">
             <a
-              href="https://github.com"
+              href="https://github.com/Ajit33"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -49,7 +63,7 @@ const HeroSection = () => {
               GitHub
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/ajit-kumar-481b6724a/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -57,12 +71,12 @@ const HeroSection = () => {
               LinkedIn
             </a>
             <a
-              href="https://twitter.com"
+              href="https://leetcode.com/u/justajit/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
             >
-              Twitter
+              LeetCode
             </a>
           </div>
         </motion.div>

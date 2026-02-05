@@ -11,35 +11,26 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Project One",
+    title: "SentinelAuth",
     description:
-      "A full-stack web application with real-time features, authentication, and a beautiful UI.",
-    tech: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "A security-first authentication system designed for production environments. Implements layered defenses including IP-based and identity-based rate limiting, Redis-backed brute-force protection, account lockouts with TTL recovery, and a clean auth pipeline separating verification, telemetry, and token issuance.",
+    tech: ["Node.js", "Express", "TypeScript", "Redis", "JWT"],
+    github: "https://github.com/Ajit33/SentinelAuth",
   },
   {
-    title: "Project Two",
+    title: "CalScheduler",
     description:
-      "An open-source CLI tool that helps developers automate their workflow and boost productivity.",
-    tech: ["Rust", "CLI", "Open Source"],
-    github: "https://github.com",
+      "A full-stack scheduling platform with OAuth-based authentication and conflict-free meeting booking. Features a custom calendar system integrated with Nylas APIs for real-time event syncing, cancellations, and email notifications, backed by secure server-side validation and transactional workflows.",
+    tech: ["Next.js", "PostgreSQL", "Prisma", "Nylas", "Zod"],
+    github: "https://github.com/Ajit33/CalScheduler",
   },
   {
-    title: "Project Three",
+    title: "Muzuly",
     description:
-      "A mobile-first e-commerce platform with seamless checkout experience and payment integration.",
-    tech: ["Next.js", "Stripe", "Tailwind CSS"],
-    github: "https://github.com",
-    live: "https://example.com",
-  },
-  {
-    title: "Project Four",
-    description:
-      "A design system and component library used by multiple teams across the organization.",
-    tech: ["React", "Storybook", "Figma"],
-    github: "https://github.com",
-  },
+      "A real-time collaborative music streaming platform with synchronized playback and chat using Socket.io. Includes role-based access control for users and admins, scalable backend APIs for playlists and libraries, and persistent real-time state management.",
+    tech: ["MERN", "Socket.io", "MongoDB", "WebSockets"],
+    github: "https://github.com/Ajit33/Muzuly",
+  }
 ];
 
 const ProjectsSection = () => {
