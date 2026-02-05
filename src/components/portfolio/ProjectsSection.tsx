@@ -44,7 +44,7 @@ const projects: Project[] = [
 
 const ProjectsSection = () => {
   return (
-    <section className="py-12 md:py-16">
+    <section className="py-8 md:py-10">
       <div className="container-portfolio">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
